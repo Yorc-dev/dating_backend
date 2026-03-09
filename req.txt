@@ -1,0 +1,30 @@
+# Core
+Django
+djangorestframework
+django-filter
+
+# Auth
+djangorestframework-simplejwt>
+django-cors-headers
+
+# Database
+psycopg2-binary
+
+# Geo (PostGIS)
+GDAL
+Shapely
+
+# WebSockets
+channels
+channels-redis>
+
+# Cache / Broker
+redis
+celery
+
+# Media
+Pillow
+
+# Utils
+python-dateutil
+python-decouple

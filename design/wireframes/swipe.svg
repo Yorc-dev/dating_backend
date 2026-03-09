@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="375" height="812" viewBox="0 0 375 812">
+  <rect width="375" height="812" fill="#FFFFFF"/>
+  <rect x="16" y="72" width="343" height="520" rx="20" fill="#F9FAFB" stroke="#E5E7EB"/>
+  <rect x="40" y="96" width="295" height="360" rx="12" fill="#D1D5DB"/>
+  <text x="32" y="480" font-family="Inter, Arial" font-size="18" fill="#0F1724">Анна, 27</text>
+  <text x="32" y="504" font-family="Inter, Arial" font-size="14" fill="#6B7280">Люблю горы, кофе и живую музыку</text>
+  <g id="actions">
+    <circle cx="87" cy="660" r="28" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <circle cx="187.5" cy="660" r="36" fill="#FF5864"/>
+    <circle cx="288" cy="660" r="28" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="187.5" y="667" text-anchor="middle" font-family="Inter" font-size="20" fill="#FFFFFF">❤</text>
+  </g>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="375" height="812" viewBox="0 0 375 812">
+  <rect width="375" height="812" fill="#FFFBFB"/>
+  <text x="187.5" y="120" text-anchor="middle" font-family="Inter" font-size="28" fill="#FF5864">Это матч!</text>
+  <rect x="56" y="160" width="120" height="160" rx="12" fill="#D1D5DB"/>
+  <rect x="199" y="160" width="120" height="160" rx="12" fill="#D1D5DB"/>
+  <text x="187.5" y="360" text-anchor="middle" font-family="Inter" font-size="16" fill="#0F1724">Вы и Анна понравились друг другу</text>
+  <rect x="32" y="420" width="311" height="56" rx="12" fill="#FF5864" />
+  <text x="187.5" y="458" text-anchor="middle" font-family="Inter" font-size="16" fill="#FFFFFF">Написать сообщение</text>
+  <rect x="32" y="492" width="311" height="56" rx="12" fill="#FFFFFF" stroke="#E5E7EB"/>
+  <text x="187.5" y="530" text-anchor="middle" font-family="Inter" font-size="16" fill="#0F1724">Продолжить свайпать</text>
+</svg>

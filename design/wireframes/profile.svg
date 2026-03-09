@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="375" height="812" viewBox="0 0 375 812">
+  <rect width="375" height="812" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="375" height="260" fill="#D1D5DB"/>
+  <circle cx="187.5" cy="200" r="64" fill="#FFFFFF" stroke="#E5E7EB"/>
+  <text x="187.5" y="280" text-anchor="middle" font-family="Inter" font-size="20" fill="#0F1724">Анна, 27</text>
+  <text x="32" y="320" font-family="Inter" font-size="14" fill="#6B7280">О себе: Путешествия, фотография, кулинария.</text>
+  <rect x="16" y="700" width="343" height="56" rx="12" fill="#4A90E2" />
+  <text x="187.5" y="738" text-anchor="middle" font-family="Inter" font-size="16" fill="#FFFFFF">Редактировать профиль</text>
+</svg>

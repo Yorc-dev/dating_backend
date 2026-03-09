@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="375" height="812" viewBox="0 0 375 812">
+  <rect width="375" height="812" fill="#FFFFFF"/>
+  <rect x="16" y="48" width="343" height="240" rx="16" fill="#F3F4F6" />
+  <text x="32" y="320" font-family="Inter, Arial" font-size="20" fill="#0F1724">Добро пожаловать</text>
+  <text x="32" y="346" font-family="Inter, Arial" font-size="14" fill="#6B7280">Встретьте новых людей рядом с вами</text>
+  <rect x="16" y="700" width="343" height="56" rx="12" fill="#FF5864" />
+  <text x="187.5" y="738" text-anchor="middle" font-family="Inter, Arial" font-size="16" fill="#FFFFFF">Начать</text>
+  <text x="32" y="380" font-family="Inter, Arial" font-size="12" fill="#6B7280">(переключение профиля, настройки местоположения и т.д.)</text>
+</svg>

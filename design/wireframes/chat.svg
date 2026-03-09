@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="375" height="812" viewBox="0 0 375 812">
+  <rect width="375" height="812" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="375" height="72" fill="#FF5864"/>
+  <text x="24" y="44" font-family="Inter" font-size="18" fill="#FFFFFF">Анна</text>
+  <g>
+    <rect x="16" y="96" width="250" height="48" rx="12" fill="#F3F4F6"/>
+    <text x="32" y="128" font-family="Inter" font-size="14" fill="#0F1724">Привет! Как прошёл твой день?</text>
+  </g>
+  <g>
+    <rect x="80" y="160" width="279" height="48" rx="12" fill="#FF5864"/>
+    <text x="88" y="192" font-family="Inter" font-size="14" fill="#FFFFFF">Отлично, спасибо — был на прогулке</text>
+  </g>
+  <rect x="16" y="740" width="295" height="48" rx="12" fill="#F9FAFB" stroke="#E5E7EB"/>
+  <text x="32" y="772" font-family="Inter" font-size="14" fill="#6B7280">Напишите сообщение...</text>
+</svg>
